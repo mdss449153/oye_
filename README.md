@@ -1,4 +1,4 @@
-# For Nisha — New Year 2027
+# Oyee — New Year 
 
 A mobile-friendly New Year 2027 love proposal built with React, Vite, and Tailwind CSS.
 
